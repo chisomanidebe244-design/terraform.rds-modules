@@ -4,3 +4,7 @@
 *.pem
 *.key
 *.tfvars
+rds_project/main.tf
+rds_project/output.tf
+rds_project/variable.tf
+rds_project/.terraform.lock.hcl
